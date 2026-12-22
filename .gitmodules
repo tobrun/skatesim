@@ -4,3 +4,9 @@
 [submodule "skatesim-opus-5.6"]
 	path = skatesim-opus-5.6
 	url = https://github.com/tobrun/skatesim-opus-5.6.git
+[submodule "skatesim-qwen3.8-flash-next"]
+	path = skatesim-qwen3.8-flash-next
+	url = https://github.com/tobrun/skatesim-qwen3.8-flash-next.git
+[submodule "skatesim-deepseek-v4.1-flash-1214"]
+	path = skatesim-deepseek-v4.1-flash-1214
+	url = https://github.com/tobrun/skatesim-deepseek-v4.1-flash-1214.git
