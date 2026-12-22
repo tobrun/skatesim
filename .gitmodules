@@ -1,0 +1,6 @@
+[submodule "skatesim-gpt-6.4-astra"]
+	path = skatesim-gpt-6.4-astra
+	url = https://github.com/tobrun/skatesim-gpt-6.4-astra.git
+[submodule "skatesim-opus-5.6"]
+	path = skatesim-opus-5.6
+	url = https://github.com/tobrun/skatesim-opus-5.6.git
